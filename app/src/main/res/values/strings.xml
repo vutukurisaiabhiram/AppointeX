@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">AppointeX</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">New Session</string>
+    <string name="second_fragment_label">Current Session</string>
+    <string name="history_fragment_label">Session History</string>
+    <string name="next">Generate Pass</string>
+    <string name="previous">Check Out</string>
+
+    <string name="welcome_title">AppointeX Check-In</string>
+    <string name="enter_name_hint">Full Name</string>
+    <string name="enter_duration_hint">Stay Duration (mins)</string>
+    <string name="id_type_hint">Select ID Type</string>
+    <string name="id_value_hint">ID Number</string>
+    <string name="check_in_header">Secure Visitor Management</string>
+
+    <string name="pass_welcome">AUTHORIZED VISITOR</string>
+    <string name="pass_time_label">Check-in:</string>
+    <string name="pass_duration_label">Duration:</string>
+    <string name="pass_expiry_label">Valid Until:</string>
+    <string name="pass_status_label">Remaining Time:</string>
+    <string name="id_info_label">ID Verified:</string>
+
+    <string name="security_title">Security Instructions</string>
+    <string name="security_instruction_1">1. Keep this pass visible at all times.</string>
+    <string name="security_instruction_2">2. Trespassing in restricted areas is strictly prohibited.</string>
+    <string name="security_instruction_3">3. Photography is not allowed in privacy-sensitive zones.</string>
+    <string name="security_instruction_4">4. Please check out before the pass expires.</string>
+
+    <string name="checkout_message">Thank you for visiting, %1$s</string>
+    <string name="back_to_start">New Appointment</string>
+    <string name="view_history">View History</string>
+    <string name="reminder_title">Pass Expiry Alert</string>
+    <string name="reminder_message">Your pass is expiring. Please head to checkout.</string>
+    <string name="enable_alarm">Enable Reminder Alarm</string>
+    <string name="reminder_5_min">5 Minutes Early</string>
+    <string name="reminder_10_min">10 Minutes Early</string>
+    <string name="reminder_at_expiry">At Expiry</string>
+    <string name="upload_photo">Upload Profile Photo</string>
+    <string name="photo_mandatory_error">Profile photo is mandatory</string>
+
+    <string name="status_active">ACTIVE</string>
+    <string name="status_expired">EXPIRED</string>
+    <string name="status_checked_out">CHECKED OUT</string>
+    <string name="no_sessions">No previous sessions found.</string>
+</resources>
